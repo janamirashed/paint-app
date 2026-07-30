@@ -64,6 +64,14 @@ Paint App is a full-stack web-based drawing application built with Angular and S
 
 ---
 
+## Design Patterns
+
+- **Factory Pattern** — `ShapeFactory` for shape instantiation
+- **Prototype Pattern** — shape cloning for duplication
+- **DTO Pattern** — decoupled frontend-backend communication
+- **MVC** — separation of business logic from controllers
+
+---
 
 ## Running Locally
 
