@@ -22,8 +22,8 @@ Paint App is a full-stack web-based drawing application built with Angular and S
 ## Screenshots
 
 <div align="center">
-  <img src="assets/ui/drawing-demo.png" width="49%" />
-  <img src="assets/ui/drawing_demo1.png" width="49%" />
+  <img src="assets/ui/drawing_demo.png" width="49%" />
+  <img src="assets/ui/drawing-demo1.png" width="49%" />
 </div>
 
 ---
