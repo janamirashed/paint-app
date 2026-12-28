@@ -4,10 +4,19 @@
 
 **A full-stack vector graphics editor with real-time rendering, undo/redo history, and JSON/XML import-export.**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)](https://angular.dev/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+
+<sub>
+<a href="#overview">Overview</a> &nbsp;·&nbsp;
+<a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+<a href="#features">Features</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+<a href="#design-patterns">Design Patterns</a> &nbsp;·&nbsp;
+<a href="#running-locally">Run Locally</a>
+</sub>
 
 </div>
 
@@ -56,7 +65,7 @@ Paint App is a full-stack web-based drawing application built with Angular and S
 ## Tech Stack
 
 | Layer | Technology |
-|-------|------------|
+| :--- | :--- |
 | Frontend | Angular 20, TypeScript, Fabric.js |
 | Backend | Java 17, Spring Boot 3.5 |
 | Serialization | Jackson (JSON + XML) |
@@ -66,10 +75,10 @@ Paint App is a full-stack web-based drawing application built with Angular and S
 
 ## Design Patterns
 
-- **Factory Pattern** — `ShapeFactory` for shape instantiation
-- **Prototype Pattern** — shape cloning for duplication
-- **DTO Pattern** — decoupled frontend-backend communication
-- **MVC** — separation of business logic from controllers
+- **Factory Pattern**: `ShapeFactory` for shape instantiation
+- **Prototype Pattern**: shape cloning for duplication
+- **DTO Pattern**: decoupled frontend-backend communication
+- **MVC**: separation of business logic from controllers
 
 ---
 
@@ -98,4 +107,13 @@ App available at `http://localhost:4200`
 
 Jana Rashed · Ahmed Sherif Abd El-Moniem · Mohamed Radwan
 
-[GitHub](https://github.com/janamirashed) · [LinkedIn](https://www.linkedin.com/in/jana-rashed/) · [Portfolio](https://janamirashed.github.io/my-portfolio/)
+---
+
+<div align="center">
+<sub>
+<strong>Jana Rashed</strong> &nbsp;·&nbsp;
+<a href="https://github.com/janamirashed">GitHub</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/jana-rashed/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://janamirashed.github.io/my-portfolio/">Portfolio</a>
+</sub>
+</div>
