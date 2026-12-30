@@ -1,18 +1,16 @@
 package com.example.paintapp.services;
 
 import com.example.paintapp.shapes.*;
-import com.example.paintapp.shapes.Rectangle;
 import com.example.paintapp.shapes.base.Shape;
 
 public class ShapeFactory {
 
-    public static Shape  createShape(ShapeDTO dto) {
-
+    public static Shape createShape(ShapeDTO dto) {
         if (dto == null || dto.getType() == null) {
             throw new IllegalArgumentException("Invalid ShapeDTO");
         }
 
-        Shape shape = switch (dto.getType().toLowerCase()){
+        Shape shape = switch (dto.getType().toLowerCase()) {
             case "circle" -> new Circle();
             case "rectangle" -> new Rectangle();
             case "square" -> new Square();
@@ -34,17 +32,6 @@ public class ShapeFactory {
         shape.setScaleX(dto.getScaleX());
         shape.setScaleY(dto.getScaleY());
 
-//        if (dto.getAngle() != null) {
-//            shape.setAngle(dto.getAngle());
-//        }
-//        if (dto.getScaleX() != null) {
-//            shape.setScaleX(dto.getScaleX());
-//        }
-//        if (dto.getScaleY() != null) {
-//            shape.setScaleY(dto.getScaleY());
-//        }
-
-        // Set all extra properties (radius, width, height, etc.)
         if (dto.getProperties() != null) {
             shape.setProperties(dto.getProperties());
         }
